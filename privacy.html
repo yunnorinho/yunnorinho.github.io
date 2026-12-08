@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy policy · Spiral Revision Backup</title>
+<meta name="description" content="How Spiral Revision Backup handles Google Drive data and OAuth credentials.">
+
+<style>:root{color-scheme:light;--paper:#f6f8fc;--ink:#15243b;--muted:#455772;--blue:#124d9b;--line:#d6dfec}*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:1rem/1.65 system-ui,sans-serif}a{color:var(--blue);text-underline-offset:.2em}a:focus-visible{outline:3px solid #1262b3;outline-offset:4px}.wrap{max-width:51rem;padding:0 1.3rem;margin:auto}header{border-bottom:1px solid var(--line);background:#fff}header .wrap{padding-block:1.2rem;display:flex;align-items:baseline;justify-content:space-between;gap:.8rem 1.5rem;flex-wrap:wrap}.brand{font-weight:750;text-decoration:none;color:var(--ink)}nav{display:flex;gap:1rem;flex-wrap:wrap}nav a[aria-current]{font-weight:750}main{padding-block:3.1rem 3.5rem}h1,h2{line-height:1.2}h1{font-size:clamp(2rem,6vw,3.5rem);margin:0 0 1rem;letter-spacing:-.04em}h2{font-size:1.35rem;margin:2rem 0 .6rem}.intro{font-size:1.2rem;color:var(--muted);max-width:38rem;margin:0 0 1.7rem}.card{background:#fff;border:1px solid var(--line);border-radius:1rem;padding:1.3rem 1.5rem;margin-top:1.7rem}.card h2:first-child{margin-top:0}footer{border-top:1px solid var(--line);padding:1rem 0;color:var(--muted)}address{font-style:normal}</style>
+</head>
+<body>
+<header><div class="wrap"><a class="brand" href="/">Spiral Revision Backup</a><nav aria-label="Primary"><a href="/">Home</a><a href="/privacy.html" aria-current="page">Privacy policy</a><a href="/terms.html">Terms of use</a></nav></div></header>
+<main class="wrap"><h1>Privacy policy</h1>
+<p class="intro">How Spiral Revision Backup accesses and uses Google Drive data.</p>
+<h2>Drive data and purpose</h2><p>The tool requests the Google Drive <code>drive.file</code> scope. It uses access to files created or opened with the tool, including their names, timestamps and contents, to upload encrypted archives, verify uploaded copies and remove expired archives. The dedicated backup account and its private destination are the intended configuration.</p>
+<h2>Storage, retention and access</h2><p>Archives are encrypted before transfer to Google Drive. The configured retention is 30 days. The backup runner stores the Drive authorization in a protected secret so scheduled jobs can run. The operator keeps the recovery key separately. Access to the private backup destination and the runner configuration is restricted to authorized operation.</p>
+<h2>Sharing and limited use</h2><p>Google Drive hosts the private archive files and GitHub Actions runs the workflow. Google user data is used to operate and secure the backup workflow. It is never sold or used for advertising. This public documentation does not receive authorization tokens or backup contents.</p>
+<h2>Revoke access or remove files</h2><p>The account owner can revoke the app’s access in <a href="https://myaccount.google.com/connections">Google Account connections</a>. The account owner can remove the encrypted archives from Drive. Contact the operator using the address below for help with retained files or credentials.</p></main>
+<footer><address class="wrap">Operator contact <a href="mailto:spiral.softwares@gmail.com">spiral.softwares@gmail.com</a></address></footer>
+</body>
+</html>
